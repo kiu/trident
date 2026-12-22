@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.pyc
+
+# FreeCAD
+*.FCBak
+
+# KiCad
+*.lck
+*-backups/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*.dsn
+*.ses
+*.crashed
+#*

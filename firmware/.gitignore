@@ -1,0 +1,16 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+
+# written by tools/git_version.py before every build
+trident/Core/Inc/build_info.h
+
+# serial_log.py output
+logs/
